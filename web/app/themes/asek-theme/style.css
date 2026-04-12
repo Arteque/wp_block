@@ -3,3 +3,10 @@ Theme Name: Asek Theme
 */
 
 @import "tailwindcss";
+
+* {
+	box-sizing: border-box;
+}
+a {
+	text-decoration: none;
+}

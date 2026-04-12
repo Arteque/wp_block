@@ -26,5 +26,8 @@
   },
   "browserslist": [
     "extends @wordpress/browserslist-config"
-  ]
+  ],
+  "dependencies": {
+    "@tailwindplus/elements": "^1.0.22"
+  }
 }
