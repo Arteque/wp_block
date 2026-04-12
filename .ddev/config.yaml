@@ -7,8 +7,8 @@ xdebug_enabled: false
 additional_hostnames: []
 additional_fqdns: []
 database:
-    type: mariadb
-    version: "11.8"
+  type: mariadb
+  version: "11.8"
 use_dns_when_possible: true
 composer_version: "2"
 web_environment: []
@@ -146,7 +146,7 @@ corepack_enable: false
 # database container will be unusable. In the global configuration it is also
 # possible to omit ddev-router, but not here.
 
-# performance_mode: "global"
+# performance_mode: "mutagen"
 # DDEV offers performance optimization strategies to improve the filesystem
 # performance depending on your host system. Should be configured globally.
 #

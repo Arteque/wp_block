@@ -5,7 +5,7 @@
   "version": "0.1.0",
   "title": "Myheader",
   "category": "widgets",
-  "icon": "smiley",
+  "icon": "header",
   "description": "Example block scaffolded with Create Block tool.",
   "example": {},
   "supports": {

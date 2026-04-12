@@ -1,0 +1,30 @@
+{
+  "name": "asek-theme",
+  "version": "1.0.0",
+  "description": "ASEK Main Theme ",
+  "main": "index.js",
+  "scripts": {
+    "build": "postcss style.css -o style.min.css --no-map",
+    "watch": "postcss style.css -o style.min.css --no-map --watch"
+  },
+  "keywords": [
+    "ASEK",
+    "Website",
+    "Wordpress",
+    "Basketball",
+    "Kénitra"
+  ],
+  "author": "Ahmed Lemssiah",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.2",
+    "@wordpress/browserslist-config": "^6.34.0",
+    "cssnano": "^7.1.2",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "tailwindcss": "^4.2.2"
+  },
+  "browserslist": [
+    "extends @wordpress/browserslist-config"
+  ]
+}
